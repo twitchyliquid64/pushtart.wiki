@@ -56,3 +56,12 @@ If the server is not running:
 #### Configuring a tart (name, owners, environment variables etc)
 
 Refer to the section: [Tart Configuration](https://github.com/twitchyliquid64/pushtart/wiki/tartconfig)
+
+
+#### Viewing server logs without local access
+
+From within the management interface: `logs`
+
+From the command line (via SSH): `ssh <server-address> -p <server-port> logs`
+
+_server-port is 2022 by default._

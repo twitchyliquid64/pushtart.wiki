@@ -10,13 +10,13 @@ DNSServ can also act as an upstream (caching) DNS server - That way you can use 
 
 _NOTE: Pushtart must be restarted for any commands mentioned in this section to take effect._
 
-Enable: `./pushtart extension --extension DNSServ --operation enable`
+**Enable**: `./pushtart extension --extension DNSServ --operation enable`
 
-Disable: `./pushtart extension --extension DNSServ --operation disable`
+**Disable**: `./pushtart extension --extension DNSServ --operation disable`
 
-Set Listener host/port: `./pushtart extension --extension DNSServ --operation set-listener --listener ":53"`
+**Set Listener host/port**: `./pushtart extension --extension DNSServ --operation set-listener --listener ":53"`
 
-Enable Recursion (let pushtart be your cache nameserver): `./pushtart extension --extension DNSServ --operation enable-recursion`
+**Enable Recursion **(let pushtart be your cache nameserver): `./pushtart extension --extension DNSServ --operation enable-recursion`
 
 When operating in recursive mode, DNSServ has a fixed-size LRU cache with a 30-minute timeout. The size of this cache can be changed with the following command:
 
@@ -25,18 +25,18 @@ When operating in recursive mode, DNSServ has a fixed-size LRU cache with a 30-m
 
 ## Listing domains and showing configuration
 
-Show configuration (all plugins): `extension --operation show-config`
+**Show configuration** (all plugins): `extension --operation show-config`
 
-List domains: `ls-dns-domains`
+**List domains**: `ls-dns-domains`
 
 ## Adding/Deleting records
 
-Creating a DNS record type A, resolving the domain crap.com to 192.168.1.1 with a cache timeout of 100 seconds:
+**Creating a DNS record** type A, resolving the domain crap.com to 192.168.1.1 with a cache timeout of 100 seconds:
 
 `./pushtart extension --extension DNSServ --operation set-record --type A --domain crap.com --address 192.168.1.1 --ttl 100`
 
 
-Delete the type A record for crap.com.
+**Delete the type A record** for crap.com.
 
 `./pushtart extension --extension DNSServ --operation delete-record --domain crap.com`
 

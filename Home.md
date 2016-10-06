@@ -4,6 +4,8 @@ Welcome to the pushtart wiki!
 
 [DNSServ](https://github.com/twitchyliquid64/pushtart/wiki/DNSServ) - Full command reference
 
+[HTTPProxy](https://github.com/twitchyliquid64/pushtart/wiki/HTTPProxy) - Full command reference
+
 ## Commands quick reference
 
 #### Setting up a git repository for integration

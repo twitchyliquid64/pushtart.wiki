@@ -10,7 +10,9 @@ Secondly, you may need to configure pushtart-specific parameters, like access co
 
 To avoid the overhead of running a heap of commands manually everytime you setup a tart, you can put the commands into a file in your repository, and these commands will be run on every `git push`.
 
-Simply create a file in your project root `tartconfig`. Commands which require the `--tart` argument can omit `--tart`, we will populate that argument for you. Lastly, you can use your tart's environment variables in your tartconfig files in the same manner as bash: `$varname, or ${varname}`. 
+Simply create a file in your project root `tartconfig`. Commands which require the `--tart` argument can omit `--tart`, we will populate that argument for you. Lastly, you can use your tart's environment variables in your tartconfig files in the same manner as bash: `$varname, or ${varname}`.
+
+If you are using environment variables and `tartconfig`, consider creating your tart prior to a `git push`, and setting up the environment variables then. That will mean your `tartconfig` is run with the correct environment variable values at first run. See below for how to 'precreate' your tart.
 
 
 ## Command reference
@@ -76,4 +78,12 @@ Always specify a reasonable lull-period - this will prevent resource wastage if 
 
 ```shell
 tart-restart-mode --tart <pushURL> --enabled yes/no --lull-period <seconds>
+```
+
+#### Precreate a tart
+
+You should only use this feature to set environment variables prior to your first `git push`. Make sure the pushURLs will match.
+
+```shell
+new-tart --tart <pushURL>
 ```

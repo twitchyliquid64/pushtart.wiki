@@ -34,6 +34,7 @@ ssh <hostname> -p 2022
 #While the server is running (run command in management interface)
  make-user --username bob --password hi --allow-ssh-password yes
 #Creates a user where: username=bob, password=hi, and user is allowed to SSH/git-push using his password
+#run ls-users to see your new user!
 ```
 
 #### Setting up a users SSH key

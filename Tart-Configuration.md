@@ -1,3 +1,16 @@
+## Configuration overview
+
+You should configure your tart in two spots.
+
+Firstly, your tart probably needs to get general information about its running environment (for instance, you may need to give it DB address/passwords or the like). This is accomplished by setting environment variables using the commands below.
+
+Secondly, you may need to configure pushtart-specific parameters, like access controls for the tart, its name, whether it logs or not. These are also configured using commands below however are not accessible to the tart when it runs.
+
+#### Storing configuration in your respositories
+
+To avoid the overhead of running a heap of commands manually everytime you setup a tart, you can put the commands into a file in your repository, and these commands will be run on every `git push`.
+
+Simply create a file in your project root `tartconfig`. Commands which require the `--tart` argument can omit `--tart`, we will populate that argument for you. Lastly, you can use your tart's environment variables in your tartconfig files in the same manner as bash: `$varname, or ${varname}`. 
 
 
 ## Command reference

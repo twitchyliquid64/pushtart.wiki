@@ -21,6 +21,12 @@ When operating in recursive mode, DNSServ has a fixed-size LRU cache with a 30-m
 `./pushtart extension --extension DNSServ --cache-size 100`
 
 
+## Listing domains and showing configuration
+
+Show configuration (all plugins): `extension --operation show-config`
+
+List domains: `ls-dns-domains`
+
 ## Adding/Deleting records
 
 Creating a DNS record type A, resolving the domain crap.com to 192.168.1.1 with a cache timeout of 100 seconds:

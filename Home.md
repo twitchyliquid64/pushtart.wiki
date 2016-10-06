@@ -2,7 +2,7 @@ Welcome to the pushtart wiki!
 
 ## Extensions
 
-[DNSServ](https://github.com/twitchyliquid64/pushtart/wiki/DNSServ)
+[DNSServ](https://github.com/twitchyliquid64/pushtart/wiki/DNSServ) - Full command reference
 
 ## Commands quick reference
 
@@ -51,3 +51,8 @@ If the server is not running:
 ```shell
 ./pushtart import-ssh-key --username <pushtart-username> --pub-key-file ~/.ssh/id_rsa.pub
 ```
+
+
+#### Configuring a tart (name, owners, environment variables etc)
+
+Refer to the section: [Tart Configuration](https://github.com/twitchyliquid64/pushtart/wiki/tartconfig)

@@ -14,6 +14,8 @@ Enable: `./pushtart extension --extension DNSServ --operation enable`
 
 Disable: `./pushtart extension --extension DNSServ --operation disable`
 
+Set Listener host/port: `./pushtart extension --extension DNSServ --operation set-listener --listener ":53"`
+
 Enable Recursion (let pushtart be your cache nameserver): `./pushtart extension --extension DNSServ --operation enable-recursion`
 
 When operating in recursive mode, DNSServ has a fixed-size LRU cache with a 30-minute timeout. The size of this cache can be changed with the following command:

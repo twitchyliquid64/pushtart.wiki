@@ -54,3 +54,12 @@ The second line deletes an existing rule that denies access to `myusername`. If 
 extension --extension HTTPProxy --operation add-authorization-rule --type USR_ALLOW --domain testdomain --username myusername
 extension --extension HTTPProxy --operation remove-authorization-rule --domain testdomain --type USR_DENY --username myusername
 ```
+
+## Status pages
+
+If you enable HTTPProxy, you can access a few additional management pages. There are:
+
+http(s)://<default-domain>:<http-port>/health - Returns 'Ok' if the server is healthy
+http(s)://<default-domain>:<http-port>/status - Displays a summary of non-sensitive configuration.
+
+More will be added in future, including pages which require authentication.

@@ -60,6 +60,7 @@ extension --extension HTTPProxy --operation remove-authorization-rule --domain t
 If you enable HTTPProxy, you can access a few additional management pages. There are:
 
 http(s)://<default-domain>:<http-port>/health - Returns 'Ok' if the server is healthy
+
 http(s)://<default-domain>:<http-port>/status - Displays a summary of non-sensitive configuration.
 
 More will be added in future, including pages which require authentication.
